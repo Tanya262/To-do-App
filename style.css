@@ -1,0 +1,33 @@
+body {
+  font-family: "Work Sans", sans-serif;
+  margin: 0;
+  font-weight: 300;
+  font-size: 1.5rem;
+  background-color: rgb(54, 112, 199);
+  color: #f4f4f4;
+
+  display: grid;
+  grid-template-areas:
+    "header header header header"
+    "...... lists  active ......";
+  grid-template-rows: auto auto;
+  grid-template-columns: 1fr minmax(100px, 300px) minmax(250px, 500px) 1fr;
+}
+
+.title {
+  grid-area: header;
+  text-align: center;
+  font-size: calc(7vw + 2rem);
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.3);
+  letter-spacing: 3px;
+  margin: -0.1em 0 0.4em;
+}
+
+.all-tasks {
+  grid-area: lists;
+}
+
+.todo-list {
+  grid-area: active;
+}

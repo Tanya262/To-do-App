@@ -28,6 +28,45 @@ body {
   grid-area: lists;
 }
 
+.task-list {
+  line-height: 1.7;
+  padding-left: 1.1rem;
+  list-style: circle;
+  font-size: 1.2rem;
+}
+
+form {
+  display: flex;
+}
+
+.new {
+  color: white;
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid currentColor;
+  font-size: inherit;
+  outline: none;
+  order: 1;
+  transition: border-bottom 150ms ease-in;
+}
+
+.new::placeholder {
+  color: #f4f4f4;
+  opacity: 0.5;
+}
+
+.new:focus {
+  border-bottom-width: 3px;
+}
+
+.new:focus::placeholder {
+  opacity: 0.2;
+}
+
+.active-list {
+  font-weight: 700;
+}
+
 .todo-list {
   grid-area: active;
 }

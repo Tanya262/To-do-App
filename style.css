@@ -35,8 +35,36 @@ body {
   font-size: 1.2rem;
 }
 
+.list-name {
+  cursor: pointer;
+}
+
+.list-name:hover {
+  opacity: 0.7;
+}
+
 form {
   display: flex;
+}
+
+.btn {
+  cursor: pointer;
+  background: 0;
+  border: 0;
+  outline: none;
+  padding: 0;
+  color: white;
+} 
+
+.btn.create {
+  font-size: 1.1rem;
+  font-weight: 900;
+  margin-right: 0.25em;
+  transition: opacity 250ms ease-in;
+}
+
+.btn.create:hover {
+  opacity: 0.7;
 }
 
 .new {
@@ -55,6 +83,10 @@ form {
   opacity: 0.5;
 }
 
+.new.list {
+  font-size: 1.1rem;
+}
+
 .new:focus {
   border-bottom-width: 3px;
 }
@@ -69,4 +101,69 @@ form {
 
 .todo-list {
   grid-area: active;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.todo-header {
+  background-color: #e4e4e4;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.list-title {
+  margin: 0;
+  margin-right: 0 1em 0 0;
+}
+
+.task-count {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.todo-body {
+  padding: 2rem;
+}
+
+[type="checkbox"] {
+  opacity: 0;
+  position: absolute;
+}
+
+.task label {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.task label::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -50%;
+  height: 1px;
+  width: 100%;
+  background: currentColor;
+  opacity: 0.1;
+}
+
+
+.custom-checkbox {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-right: 0.75rem;
+  cursor: pointer;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  transform: scale(1);
+  transition: transform 300ms ease-in-out;
+}
+
+.task:hover .custom-checkbox {
+  transform: scale(1.2);
+  color: rgb(54, 112, 199);
 }
